@@ -1,0 +1,146 @@
+{
+  "chocolate": {
+    "nome": "Chocolate Forno",
+    "hex": "#3B1F14",
+    "rgb": [
+      59,
+      31,
+      20
+    ],
+    "cmyk_aproximado": [
+      0,
+      47,
+      66,
+      77
+    ],
+    "uso": "Primária · logo, títulos e textos"
+  },
+  "amor": {
+    "nome": "Vermelho Amor",
+    "hex": "#C42D3A",
+    "rgb": [
+      196,
+      45,
+      58
+    ],
+    "cmyk_aproximado": [
+      0,
+      77,
+      70,
+      23
+    ],
+    "uso": "Primária · coração, destaques e chamadas"
+  },
+  "creme": {
+    "nome": "Creme Massa",
+    "hex": "#FBF1E3",
+    "rgb": [
+      251,
+      241,
+      227
+    ],
+    "cmyk_aproximado": [
+      0,
+      4,
+      10,
+      2
+    ],
+    "uso": "Fundo principal · respiro"
+  },
+  "caramelo": {
+    "nome": "Caramelo Casquinha",
+    "hex": "#B8682E",
+    "rgb": [
+      184,
+      104,
+      46
+    ],
+    "cmyk_aproximado": [
+      0,
+      43,
+      75,
+      28
+    ],
+    "uso": "Secundária · subtítulos e detalhes"
+  },
+  "queijo": {
+    "nome": "Dourado Queijo",
+    "hex": "#EDB247",
+    "rgb": [
+      237,
+      178,
+      71
+    ],
+    "cmyk_aproximado": [
+      0,
+      25,
+      70,
+      7
+    ],
+    "uso": "Secundária · linha de salgados"
+  },
+  "glace": {
+    "nome": "Rosa Glacê",
+    "hex": "#F5CFC8",
+    "rgb": [
+      245,
+      207,
+      200
+    ],
+    "cmyk_aproximado": [
+      0,
+      16,
+      18,
+      4
+    ],
+    "uso": "Apoio · linha de doces e fundos suaves"
+  },
+  "cacau": {
+    "nome": "Cacau",
+    "hex": "#7A5240",
+    "rgb": [
+      122,
+      82,
+      64
+    ],
+    "cmyk_aproximado": [
+      0,
+      33,
+      48,
+      52
+    ],
+    "uso": "Neutra · texto secundário"
+  },
+  "farinha": {
+    "nome": "Farinha",
+    "hex": "#EADBC8",
+    "rgb": [
+      234,
+      219,
+      200
+    ],
+    "cmyk_aproximado": [
+      0,
+      6,
+      15,
+      8
+    ],
+    "uso": "Neutra · linhas e divisores"
+  },
+  "kraft": {
+    "nome": "Kraft",
+    "hex": "#C9A27A",
+    "rgb": [
+      201,
+      162,
+      122
+    ],
+    "cmyk_aproximado": [
+      0,
+      19,
+      39,
+      21
+    ],
+    "uso": "Suporte de embalagem"
+  }
+}

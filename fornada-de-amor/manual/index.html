@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fornada de Amor · Manual da Marca</title>
+<meta name="description" content="Manual de identidade visual da Fornada de Amor: logo, cores, tipografia, grafismos, embalagens, papelaria e redes sociais.">
+<link rel="icon" href="../01-logo/favicon/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Fraunces";src:url("../03-tipografia/fontes/Fraunces-Variable.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url("../03-tipografia/fontes/Nunito-Variable.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+@font-face{font-family:"Dancing Script";src:url("../03-tipografia/fontes/DancingScript-Variable.ttf") format("truetype");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Caveat";src:url("../03-tipografia/fontes/Caveat-Variable.ttf") format("truetype");font-weight:400 700;font-display:swap}
+:root{
+  --chocolate:#3B1F14;--amor:#C42D3A;--creme:#FBF1E3;--caramelo:#B8682E;--queijo:#EDB247;
+  --glace:#F5CFC8;--cacau:#7A5240;--farinha:#EADBC8;--kraft:#C9A27A;--branco:#FFFFFF;
+  --titulo:"Fraunces",Georgia,serif;--script:"Dancing Script",cursive;--texto:"Nunito","Helvetica Neue",Arial,sans-serif;--mao:"Caveat",cursive;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--chocolate);font-family:var(--texto);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--amor)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);font-variation-settings:"SOFT" 100,"WONK" 0;line-height:1.1;margin:0 0 .4em}
+h2{font-size:clamp(34px,5vw,54px);font-weight:800}
+h3{font-size:24px;font-weight:600;margin-top:1.6em}
+p{margin:0 0 1em;max-width:68ch}
+.eyebrow{font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--caramelo);margin-bottom:.6em}
+.script{font-family:var(--script);color:var(--amor);font-weight:700}
+.muted{color:var(--cacau)}
+
+/* capa */
+.capa{min-height:100vh;display:grid;place-items:center;text-align:center;padding:48px 24px;position:relative;overflow:hidden;
+  background:url("../04-grafismos/padrao-ilustrado-tile.png") 0 0/240px 240px, var(--creme)}
+.capa .card{background:var(--creme);border-radius:32px;padding:48px clamp(20px,5vw,72px);box-shadow:0 30px 60px -30px rgba(59,31,20,.35);max-width:720px}
+.capa img{width:min(420px,80vw);margin:0 auto 8px}
+.capa .meta{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;font-size:14px;color:var(--cacau);margin-top:20px}
+.toldo{height:56px;background:url("../04-grafismos/toldo.png") 0 0/auto 100% repeat-x}
+
+/* nav */
+nav.idx{position:sticky;top:0;z-index:5;background:var(--chocolate);}
+nav.idx .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.idx a{color:var(--creme);text-decoration:none;font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;white-space:nowrap}
+nav.idx a:hover{background:rgba(251,241,227,.12)}
+
+section{padding:88px 0;border-bottom:1px solid var(--farinha)}
+section.escuro{background:var(--chocolate);color:var(--creme)}
+section.escuro .muted{color:#D9BFAE}
+section.escuro .eyebrow{color:var(--queijo)}
+section.branco{background:#fff}
+.num{font-family:var(--titulo);font-weight:800;color:var(--amor);font-size:20px;margin-right:8px}
+
+.grid{display:grid;gap:24px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.tile{background:#fff;border-radius:22px;padding:24px;border:1px solid var(--farinha)}
+.tile.creme{background:var(--creme)}
+.tile.choc{background:var(--chocolate);border-color:var(--chocolate);color:var(--creme)}
+.tile.amor{background:var(--amor);border-color:var(--amor);color:var(--creme)}
+.tile h4{font-family:var(--titulo);font-size:20px;margin:0 0 .3em;font-weight:700}
+.tile p{font-size:15px;margin:0}
+.fig{border-radius:22px;overflow:hidden;border:1px solid var(--farinha);background:#fff}
+.fig figcaption{padding:12px 18px;font-size:14px;color:var(--cacau);background:#fff;border-top:1px solid var(--farinha)}
+figure{margin:0}
+.center img{margin:0 auto}
+.pad img{padding:28px}
+.dark{background:var(--chocolate)!important}
+.red{background:var(--amor)!important}
+.cr{background:var(--creme)!important}
+
+/* antes/depois */
+.ad{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center}
+.ad .seta{font-family:var(--titulo);font-size:48px;color:var(--amor)}
+@media (max-width:760px){.ad{grid-template-columns:1fr}.ad .seta{transform:rotate(90deg);justify-self:center}}
+
+ul.check{list-style:none;padding:0;margin:0}
+ul.check li{padding-left:28px;position:relative;margin:.4em 0}
+ul.check li::before{content:"♥";position:absolute;left:0;color:var(--amor)}
+ul.x li::before{content:"✕";color:var(--cacau)}
+
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--farinha);vertical-align:top}
+th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--caramelo);background:var(--creme)}
+.tbl{overflow-x:auto;border-radius:16px;border:1px solid var(--farinha)}
+.sw{display:inline-block;width:18px;height:18px;border-radius:6px;vertical-align:-3px;margin-right:8px;border:1px solid rgba(0,0,0,.08)}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.ok{background:#E4F2E1;color:#2D6A2A}.mid{background:#FFF1CF;color:#7A5300}
+
+.voz{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:18px;overflow:hidden;border:1px solid var(--farinha)}
+.voz div{padding:16px 18px;background:#fff;font-size:15px}
+.voz div:nth-child(odd){background:var(--creme)}
+.voz .h{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--caramelo)}
+
+footer{background:var(--chocolate);color:var(--creme);padding:64px 0;text-align:center}
+footer img{width:220px;margin:0 auto 16px}
+@media print{nav.idx{display:none}section{break-inside:avoid-page;padding:48px 0}.capa{min-height:auto}}
+</style>
+</head>
+<body>
+
+<header class="capa">
+  <div class="card">
+    <img src="../01-logo/svg/principal/fda-principal-positivo.svg" alt="Logo Fornada de Amor">
+    <div class="eyebrow" style="margin-top:20px">Manual de identidade visual</div>
+    <p style="margin:0 auto;font-size:18px">Tudo o que a marca precisa para parecer o que ela é: <span class="script" style="font-size:26px">feita em casa, com muito carinho.</span></p>
+    <div class="meta"><span>Versão 1.0</span><span>Novembro de 2026</span><span>Doces &amp; salgados caseiros</span></div>
+  </div>
+</header>
+<div class="toldo" role="presentation"></div>
+
+<nav class="idx" aria-label="Capítulos"><div class="wrap">
+  <a href="#fundamentos">1 · Fundamentos</a><a href="#redesenho">2 · Redesenho</a><a href="#logo">3 · Logo</a><a href="#cores">4 · Cores</a>
+  <a href="#tipografia">5 · Tipografia</a><a href="#grafismos">6 · Grafismos</a><a href="#imagem">7 · Fotos e IA</a>
+  <a href="#embalagens">8 · Embalagens</a><a href="#papelaria">9 · Papelaria</a><a href="#redes">10 · Redes</a><a href="#regras">11 · Pode / Não pode</a><a href="#arquivos">12 · Arquivos</a>
+</div></nav>
+
+<!-- 1 -->
+<section id="fundamentos"><div class="wrap">
+  <div class="eyebrow"><span class="num">01</span>Fundamentos da marca</div>
+  <h2>Uma fornada pequena, feita com <span class="script">amor</span>.</h2>
+  <p style="font-size:20px">A Fornada de Amor é uma confeitaria caseira de doces e salgados assados: cookies, rosquinhas amanteigadas com goiabada, pão de queijo e palitos de queijo, feitos em fornadas pequenas, por encomenda, com receita de família.</p>
+  <div class="grid g2" style="margin-top:32px">
+    <div class="tile creme"><h4>Para quem</h4><p>Vizinhos, famílias, colegas de trabalho e quem quer presentear. Pessoas que valorizam o “feito por alguém” mais do que o “feito por uma fábrica”.</p></div>
+    <div class="tile creme"><h4>Diferencial</h4><p>Proximidade. Quem compra conhece quem faz, recebe fresquinho e sente o cuidado em cada detalhe da embalagem.</p></div>
+  </div>
+  <h3>Propósito</h3>
+  <p>Levar o cheirinho de forno de casa para a mesa dos outros. <span class="muted">Na prática visual: calor, aconchego e capricho em cada detalhe, nunca frieza industrial.</span></p>
+  <h3>Valores e o que eles pedem do design</h3>
+  <div class="grid g4">
+    <div class="tile"><h4>Caseiro</h4><p>Formas arredondadas, cores de massa assada, textura de papel kraft.</p></div>
+    <div class="tile"><h4>Afeto</h4><p>O coração aparece, mas com medida: um por peça, como um carimbo.</p></div>
+    <div class="tile"><h4>Capricho</h4><p>Alinhamento limpo, respiro generoso, etiquetas organizadas.</p></div>
+    <div class="tile"><h4>Proximidade</h4><p>Linguagem de conversa, letra de mão nos bilhetes, rosto da confeiteira nas redes.</p></div>
+  </div>
+  <h3>Palavras-chave visuais</h3>
+  <div class="grid g2">
+    <div class="tile"><h4>Somos</h4><ul class="check"><li>Aconchegantes e calorosos</li><li>Artesanais, mas organizados</li><li>Alegres com delicadeza</li><li>Retrô de padaria de bairro</li></ul></div>
+    <div class="tile"><h4>Não somos</h4><ul class="check x"><li>Industriais ou frios</li><li>Infantis ou cheios de brilho</li><li>Rústicos demais (sujo, envelhecido)</li><li>Gourmet distante e caro</li></ul></div>
+  </div>
+  <h3>Tom de voz</h3>
+  <p>Fala como uma vizinha querida que cozinha muito bem: próxima, animada e clara com preço e prazo.</p>
+  <div class="voz">
+    <div class="h">Assim</div><div class="h">Não assim</div>
+    <div>“Saiu fornada nova de cookie! Quem vai querer?”</div><div>“Produto disponível para aquisição.”</div>
+    <div>“Encomendas até quinta pra entregar no sábado.”</div><div>“Consulte disponibilidade conforme demanda.”</div>
+    <div>“Obrigada por levar um pedacinho do nosso amor pra casa.”</div><div>“Agradecemos a preferência.”</div>
+  </div>
+</div></section>
+
+<!-- 2 -->
+<section id="redesenho" class="branco"><div class="wrap">
+  <div class="eyebrow"><span class="num">02</span>Do logo original ao novo sistema</div>
+  <h2>Mantivemos a alma e simplificamos o traço.</h2>
+  <div class="ad" style="margin:32px 0">
+    <figure class="fig"><img src="../00-referencia/logo-original.jpg" alt="Logo original com ilustração da confeiteira"><figcaption>Antes: ilustração completa</figcaption></figure>
+    <div class="seta" aria-hidden="true">→</div>
+    <figure class="fig"><img class="pad" src="../01-logo/svg/selo/fda-selo-positivo.svg" alt="Novo selo Fornada de Amor"><figcaption>Depois: selo vetorial</figcaption></figure>
+  </div>
+  <div class="grid g2">
+    <div class="tile creme"><h4>Diagnóstico do original</h4>
+      <ul class="check x">
+        <li>Muitos detalhes (rosto, cesta, 4 produtos, 10 corações): some quando reduzido a 3 cm ou no ícone do Instagram.</li>
+        <li>Imagem rasterizada (JPG): não amplia sem perder qualidade e não sai bem em carimbo, adesivo de 1 cor ou serigrafia.</li>
+        <li>Texto pequeno da faixa fica ilegível em embalagens.</li>
+        <li>Arte gerada por IA: difícil de editar, de reproduzir com fidelidade e de registrar como marca.</li>
+      </ul></div>
+    <div class="tile creme"><h4>O que preservamos</h4>
+      <ul class="check">
+        <li>A casinha com chaminé e o vapor que vira coração.</li>
+        <li>O par chocolate + vermelho, quente e afetivo.</li>
+        <li>“Fornada” firme e “de Amor” em letra cursiva com coração.</li>
+        <li>O selo redondo com pesponto tracejado e a frase “feitos em casa”.</li>
+        <li>A confeiteira, agora como mascote para redes e adesivos (cap. 7).</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<!-- 3 -->
+<section id="logo"><div class="wrap">
+  <div class="eyebrow"><span class="num">03</span>Logo</div>
+  <h2>O símbolo Casinha-Forno</h2>
+  <div class="grid g2" style="align-items:center">
+    <figure class="fig cr pad center"><img src="../01-logo/svg/simbolo/fda-simbolo-positivo.svg" alt="Símbolo" style="max-width:300px"></figure>
+    <div>
+      <p><strong>Telhado + chaminé</strong>: é feito em casa. <strong>Vapor que vira coração</strong>: o cheirinho saindo do forno é o amor indo embora para a casa do cliente. <strong>Boca de forno em arco com coração aceso</strong>: o amor é o ingrediente que está assando. <strong>Bancada</strong>: base estável, como a mesa onde tudo acontece.</p>
+      <p>Construído só com traços grossos e formas cheias, o símbolo funciona em 1 cor, em carimbo, em bordado e a 24 px.</p>
+      <p class="muted">Assinatura: <strong>Fraunces 800</strong> (serifada macia) para “Fornada” e <strong>Dancing Script 700</strong> para “de Amor”, já convertidas em curvas nos arquivos.</p>
+    </div>
+  </div>
+
+  <h3>Versões</h3>
+  <div class="grid g3">
+    <figure class="fig"><img class="pad" src="../01-logo/svg/principal/fda-principal-positivo.svg" alt="Principal"><figcaption><strong>Principal (vertical)</strong>: uso preferencial.</figcaption></figure>
+    <figure class="fig"><img class="pad" src="../01-logo/svg/horizontal/fda-horizontal-positivo.svg" alt="Horizontal"><figcaption><strong>Horizontal</strong>: faixas, cabeçalhos, cartão.</figcaption></figure>
+    <figure class="fig"><img class="pad" src="../01-logo/svg/selo/fda-selo-positivo.svg" alt="Selo"><figcaption><strong>Selo</strong>: tampas, adesivos, sacolas.</figcaption></figure>
+    <figure class="fig"><img class="pad" src="../01-logo/svg/assinatura/fda-assinatura-positivo.svg" alt="Assinatura"><figcaption><strong>Assinatura</strong>: quando o símbolo já aparece por perto.</figcaption></figure>
+    <figure class="fig"><img class="pad" src="../01-logo/svg/simbolo/fda-simbolo-positivo.svg" alt="Símbolo" style="max-width:220px;margin:auto"><figcaption><strong>Símbolo</strong>: avatar, favicon, lacre, carimbo.</figcaption></figure>
+    <figure class="fig"><img class="pad" src="../01-logo/favicon/favicon.svg" alt="Ícone de app" style="max-width:180px;margin:auto"><figcaption><strong>Ícone</strong>: favicon e atalhos.</figcaption></figure>
+  </div>
+
+  <h3>Versões de cor</h3>
+  <div class="grid g4">
+    <figure class="fig"><img class="pad" src="../01-logo/svg/principal/fda-principal-positivo.svg" alt=""><figcaption>Positivo: fundos claros</figcaption></figure>
+    <figure class="fig dark"><img class="pad" src="../01-logo/svg/principal/fda-principal-negativo.svg" alt=""><figcaption>Negativo: fundo chocolate</figcaption></figure>
+    <figure class="fig red"><img class="pad" src="../01-logo/svg/principal/fda-principal-vermelho.svg" alt=""><figcaption>Sobre Vermelho Amor</figcaption></figure>
+    <figure class="fig"><img class="pad" src="../01-logo/svg/principal/fda-principal-mono-chocolate.svg" alt=""><figcaption>1 cor: carimbo, kraft, laser</figcaption></figure>
+  </div>
+
+  <h3>Área de proteção e tamanho mínimo</h3>
+  <p>Mantenha livre ao redor do logo um espaço igual a <strong>x</strong>, a largura da boca do forno. Nada de texto, foto ou borda dentro dessa área.</p>
+  <figure class="fig"><img src="../01-logo/construcao-area-de-protecao.png" alt="Diagrama de área de proteção"></figure>
+  <div style="height:24px"></div>
+  <figure class="fig"><img src="../01-logo/tamanho-minimo.png" alt="Tamanhos mínimos"><figcaption>Abaixo desses tamanhos, troque para a versão mais simples (principal → símbolo).</figcaption></figure>
+
+  <h3>Usos incorretos</h3>
+  <figure class="fig"><img src="../01-logo/usos-incorretos.png" alt="Exemplos de uso incorreto do logo"></figure>
+</div></section>
+
+<!-- 4 -->
+<section id="cores" class="branco"><div class="wrap">
+  <div class="eyebrow"><span class="num">04</span>Cores</div>
+  <h2>Cores de forno, massa e recheio</h2>
+  <p>Chocolate dá estrutura e confiança. Vermelho Amor é o coração: aparece pouco e por isso chama atenção. Creme é o respiro, a cor da massa crua. Caramelo, Queijo e Glacê vêm direto dos produtos e diferenciam linhas (doces × salgados).</p>
+  <figure class="fig"><img src="../02-cores/paleta.png" alt="Paleta de cores com códigos"></figure>
+  <div style="height:24px"></div>
+  <figure class="fig"><img src="../02-cores/proporcao.png" alt="Proporção de uso das cores"></figure>
+  <h3>Contraste e leitura</h3>
+  <div class="tbl"><table>
+    <tr><th>Texto / fundo</th><th>Contraste</th><th>Uso</th></tr>
+    <tr><td><span class="sw" style="background:#3B1F14"></span>Chocolate sobre Creme</td><td>13,5 : 1</td><td><span class="pill ok">qualquer texto</span></td></tr>
+    <tr><td><span class="sw" style="background:#C42D3A"></span>Vermelho Amor sobre Creme</td><td>5,0 : 1</td><td><span class="pill ok">texto e botões</span></td></tr>
+    <tr><td><span class="sw" style="background:#FBF1E3"></span>Creme sobre Vermelho Amor</td><td>5,0 : 1</td><td><span class="pill ok">botões e faixas</span></td></tr>
+    <tr><td><span class="sw" style="background:#7A5240"></span>Cacau sobre Creme</td><td>6,1 : 1</td><td><span class="pill ok">texto secundário</span></td></tr>
+    <tr><td><span class="sw" style="background:#EDB247"></span>Queijo sobre Chocolate</td><td>8,0 : 1</td><td><span class="pill ok">destaques no escuro</span></td></tr>
+    <tr><td><span class="sw" style="background:#B8682E"></span>Caramelo sobre Creme</td><td>3,7 : 1</td><td><span class="pill mid">só títulos e rótulos grandes/negrito</span></td></tr>
+  </table></div>
+  <p class="muted" style="margin-top:12px">CMYK nos arquivos é uma conversão aproximada. Para impressão em gráfica, peça <strong>prova de cor</strong> antes da tiragem e ajuste com o fornecedor.</p>
+  <p>Arquivos: <a href="../02-cores/cores.css">cores.css</a> (variáveis para site), <a href="../02-cores/cores.json">cores.json</a>, <a href="../02-cores/fornada-de-amor.gpl">paleta .gpl</a> (GIMP/Inkscape/Krita).</p>
+</div></section>
+
+<!-- 5 -->
+<section id="tipografia"><div class="wrap">
+  <div class="eyebrow"><span class="num">05</span>Tipografia</div>
+  <h2>Quatro vozes, cada uma no seu lugar</h2>
+  <div class="grid g2">
+    <div class="tile"><div class="eyebrow">Títulos</div><div style="font-family:var(--titulo);font-weight:800;font-size:48px;font-variation-settings:'SOFT' 100">Fraunces</div><p>Serifada macia e calorosa. Pesos 600–800. Nomes de produto, títulos, preços em destaque.</p></div>
+    <div class="tile"><div class="eyebrow">Afeto</div><div class="script" style="font-size:52px">Dancing Script</div><p>Só para palavras de emoção (“Novidade!”, “Obrigada!”, “de Amor”). Máximo de 3 palavras.</p></div>
+    <div class="tile"><div class="eyebrow">Texto</div><div style="font-weight:800;font-size:48px">Nunito</div><p>Arredondada e muito legível. Textos, ingredientes, validade, legendas. Rótulos em CAIXA ALTA espaçada (800, +0,15 em).</p></div>
+    <div class="tile"><div class="eyebrow">Bilhetes</div><div style="font-family:var(--mao);font-weight:700;font-size:54px">Caveat</div><p>Letra de mão para recados, cartões de agradecimento e detalhes de bastidores.</p></div>
+  </div>
+  <div style="height:24px"></div>
+  <figure class="fig"><img src="../03-tipografia/especimes.png" alt="Espécime tipográfico"></figure>
+  <p class="muted" style="margin-top:12px">Todas as fontes são gratuitas (licença SIL Open Font License, uso comercial liberado) e estão em <code>03-tipografia/fontes</code>. No Canva, todas estão disponíveis com o mesmo nome.</p>
+</div></section>
+
+<!-- 6 -->
+<section id="grafismos" class="branco"><div class="wrap">
+  <div class="eyebrow"><span class="num">06</span>Grafismos</div>
+  <h2>Padrões, toldo, ilustrações e ícones</h2>
+  <div class="grid g3">
+    <figure class="fig"><img src="../04-grafismos/padrao-ilustrado-aplicado.png" alt=""><figcaption><strong>Padrão ilustrado</strong>: tampas, papel de seda, fundos</figcaption></figure>
+    <figure class="fig"><img src="../04-grafismos/padrao-glace-aplicado.png" alt=""><figcaption><strong>Padrão glacê</strong>: linha de doces, datas especiais</figcaption></figure>
+    <figure class="fig"><img src="../04-grafismos/padrao-chocolate-aplicado.png" alt=""><figcaption><strong>Padrão chocolate</strong>: fundo discreto, versão premium</figcaption></figure>
+  </div>
+  <h3>Toldo de padaria</h3>
+  <p>Listras com festões em Vermelho Amor e Creme. É a “moldura” da marca: topo de cardápios, laterais de caixas, cartões e posts. Use sempre na borda, nunca no meio da peça.</p>
+  <figure class="fig"><img src="../04-grafismos/toldo.png" alt="Toldo"></figure>
+  <h3>Ilustrações de produto</h3>
+  <div class="grid g4" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))">
+    <figure class="fig cr pad"><img src="../04-grafismos/ilustracoes/cookie.svg" alt="Cookie"></figure>
+    <figure class="fig cr pad"><img src="../04-grafismos/ilustracoes/rosquinha.svg" alt="Rosquinha"></figure>
+    <figure class="fig cr pad"><img src="../04-grafismos/ilustracoes/paodequeijo.svg" alt="Pão de queijo"></figure>
+    <figure class="fig cr pad"><img src="../04-grafismos/ilustracoes/palito.svg" alt="Palito de queijo"></figure>
+    <figure class="fig cr pad"><img src="../04-grafismos/ilustracoes/coracao.svg" alt="Coração"></figure>
+  </div>
+  <h3>Ícones</h3>
+  <p>Traço de 3,2 px em grade de 48 px, pontas arredondadas, um detalhe preenchido em Vermelho Amor. Use os ícones do kit em vez de emojis em peças impressas.</p>
+  <figure class="fig"><img src="../04-grafismos/icones.png" alt="Biblioteca de ícones"></figure>
+</div></section>
+
+<!-- 7 -->
+<section id="imagem"><div class="wrap">
+  <div class="eyebrow"><span class="num">07</span>Fotografia, mascote e IA</div>
+  <h2>Foto de verdade, luz de janela</h2>
+  <div class="grid g3">
+    <div class="tile"><h4>Luz</h4><p>Natural, de janela, de lado. Tons quentes. Nada de flash direto ou luz azulada de lâmpada fria.</p></div>
+    <div class="tile"><h4>Cenário</h4><p>Bancada de madeira clara, pano de prato, papel manteiga, a caixa da marca. Fundos creme ou glacê.</p></div>
+    <div class="tile"><h4>Composição</h4><p>Close no produto, de cima (flat lay) ou a 45°. Mostre a textura: a casquinha, o queijo derretido, o açúcar.</p></div>
+    <div class="tile"><h4>Gente</h4><p>Mãos amassando, a confeiteira sorrindo, o momento da entrega. Bastidores geram confiança.</p></div>
+    <div class="tile"><h4>Edição</h4><p>Leve: +calor, +contraste suave. Sem filtros pesados nem saturação exagerada.</p></div>
+    <div class="tile"><h4>Evite</h4><p>Fotos de banco de imagem, produtos que não são seus, cenários bagunçados, sombras duras.</p></div>
+  </div>
+  <h3>A confeiteira como mascote</h3>
+  <div class="grid g2" style="align-items:center">
+    <figure class="fig"><img src="../00-referencia/logo-original.jpg" alt="Ilustração original da confeiteira" loading="lazy"></figure>
+    <div><p>A ilustração do logo original tem muito carisma, mas é detalhada demais para ser logo. Ela ganha um papel novo: <strong>mascote</strong> em posts de boas-vindas, adesivos grandes, avisos (“fechado pra férias”) e no destaque “Bastidores”.</p>
+      <p>Recomendação: encomendar a um ilustrador uma versão vetorial dela nas cores da paleta, com 3–4 expressões (feliz, piscando, com bandeja, acenando).</p></div>
+  </div>
+  <h3>Regras para imagens com IA</h3>
+  <div class="grid g2">
+    <div class="tile"><h4>Pode</h4><ul class="check"><li>Rascunhos e ideias de composição</li><li>Fundos e texturas genéricas</li><li>Ilustrações decorativas, revisadas</li></ul></div>
+    <div class="tile"><h4>Não pode</h4><ul class="check x"><li>Fingir que é foto do produto real</li><li>Mãos/rostos deformados, textos ilegíveis</li><li>Gerar o logo de novo: use sempre os arquivos oficiais</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 8 -->
+<section id="embalagens" class="branco"><div class="wrap">
+  <div class="eyebrow"><span class="num">08</span>Embalagens</div>
+  <h2>A embalagem é o primeiro abraço</h2>
+  <div class="grid g2">
+    <figure class="fig"><img src="../05-embalagens/caixa-mockup.png" alt="Mockup da caixa de presente"><figcaption><strong>Caixa de presente 20×20×5 cm</strong>: tampa com padrão e selo, laterais com toldo.</figcaption></figure>
+    <figure class="fig"><img src="../05-embalagens/caixa-tampa-faca.png" alt="Faca da tampa"><figcaption><strong>Faca da tampa</strong> com linhas de corte e vinco, em mm, pronta para a gráfica conferir.</figcaption></figure>
+    <figure class="fig"><img src="../05-embalagens/sacola-kraft-mockup.png" alt="Sacola kraft"><figcaption><strong>Sacola kraft</strong>: selo em 1 cor (carimbo ou silk).</figcaption></figure>
+    <div class="grid" style="gap:24px">
+      <figure class="fig cr pad"><img src="../05-embalagens/adesivo-lacre-50mm.png" alt="Adesivo lacre" style="max-width:220px;margin:auto"><figcaption><strong>Lacre Ø 50 mm</strong>: fecha saquinhos e caixas.</figcaption></figure>
+      <figure class="fig cr pad"><img src="../05-embalagens/adesivo-selo-60mm.png" alt="Adesivo selo" style="max-width:220px;margin:auto"><figcaption><strong>Adesivo selo Ø 60 mm</strong>: tampas de pote e caixas lisas.</figcaption></figure>
+    </div>
+  </div>
+  <div class="grid g3" style="margin-top:24px">
+    <figure class="fig cr pad"><img src="../05-embalagens/tag-saquinho-frente.png" alt="Tag frente" style="max-width:200px;margin:auto"><figcaption><strong>Tag 5×9 cm</strong> (frente)</figcaption></figure>
+    <figure class="fig cr pad"><img src="../05-embalagens/tag-saquinho-verso.png" alt="Tag verso" style="max-width:200px;margin:auto"><figcaption>Verso para preencher à mão</figcaption></figure>
+    <figure class="fig cr pad"><img src="../05-embalagens/etiqueta-produto-100x60mm.png" alt="Etiqueta de produto"><figcaption><strong>Etiqueta 10×6 cm</strong>: produto, peso, datas e alergênicos.</figcaption></figure>
+  </div>
+  <div class="tile creme" style="margin-top:24px"><h4>Rotulagem</h4><p>Alimentos embalados para venda precisam informar ingredientes, validade e alergênicos (ex.: “CONTÉM GLÚTEN”, “CONTÉM LACTOSE”). Confira as exigências da vigilância sanitária do seu município. As etiquetas já têm o espaço reservado.</p></div>
+  <h3>Papel de seda / forro</h3>
+  <figure class="fig"><img src="../05-embalagens/papel-de-seda.png" alt="Papel de seda estampado" style="max-height:420px;width:auto;margin:auto"></figure>
+</div></section>
+
+<!-- 9 -->
+<section id="papelaria"><div class="wrap">
+  <div class="eyebrow"><span class="num">09</span>Papelaria</div>
+  <h2>Cartões e cardápio</h2>
+  <div class="grid g2">
+    <figure class="fig"><img src="../06-papelaria/cartao-visita-frente.png" alt="Cartão de visita frente"><figcaption>Cartão de visita 9×5 cm · frente</figcaption></figure>
+    <figure class="fig"><img src="../06-papelaria/cartao-visita-verso.png" alt="Cartão de visita verso"><figcaption>Verso: troque “Seu Nome” e os contatos</figcaption></figure>
+    <figure class="fig cr pad"><img src="../06-papelaria/cartao-agradecimento-10x15.png" alt="Cartão de agradecimento" style="max-width:340px;margin:auto"><figcaption>Cartão de agradecimento 10×15 cm: vai em toda encomenda</figcaption></figure>
+    <figure class="fig cr pad"><img src="../06-papelaria/cardapio-a5.png" alt="Cardápio A5" style="max-width:380px;margin:auto"><figcaption>Cardápio A5: imprimir ou enviar em PDF pelo WhatsApp</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- 10 -->
+<section id="redes" class="branco"><div class="wrap">
+  <div class="eyebrow"><span class="num">10</span>Redes sociais</div>
+  <h2>Feed quentinho, consistente</h2>
+  <div class="grid g3">
+    <figure class="fig"><img src="../07-redes-sociais/post-feed-1080x1350.png" alt="Post feed"><figcaption>Post 4:5: “Fornada de hoje”</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/post-produto-1080.png" alt="Post produto"><figcaption>Post 1:1: lançamento de produto</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/story-1080x1920.png" alt="Story"><figcaption>Story: cardápio da semana</figcaption></figure>
+  </div>
+  <h3>Avatar e destaques</h3>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:16px">
+    <figure class="fig"><img src="../07-redes-sociais/avatar-simbolo.png" alt="Avatar símbolo" style="border-radius:50%"><figcaption>Avatar</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/avatar-selo.png" alt="Avatar selo" style="border-radius:50%"><figcaption>Avatar selo</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/destaques/destaque-cardapio.png" alt="" style="border-radius:50%"><figcaption>Cardápio</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/destaques/destaque-encomendas.png" alt="" style="border-radius:50%"><figcaption>Encomendas</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/destaques/destaque-clientes.png" alt="" style="border-radius:50%"><figcaption>Clientes</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/destaques/destaque-bastidores.png" alt="" style="border-radius:50%"><figcaption>Bastidores</figcaption></figure>
+    <figure class="fig"><img src="../07-redes-sociais/destaques/destaque-entrega.png" alt="" style="border-radius:50%"><figcaption>Entrega</figcaption></figure>
+  </div>
+  <div class="grid g3" style="margin-top:24px">
+    <div class="tile creme"><h4>Ritmo</h4><p>Alterne: foto de produto → bastidores → depoimento de cliente → cardápio/arte. Nunca 3 artes seguidas.</p></div>
+    <div class="tile creme"><h4>Legendas</h4><p>Comece com o cheiro e o sabor, termine com prazo e como pedir. Um emoji de coração no máximo.</p></div>
+    <div class="tile creme"><h4>Templates</h4><p>Os SVGs abrem no Canva, Figma ou Inkscape: troque foto, produto e preço, mantendo margens e cores.</p></div>
+  </div>
+</div></section>
+
+<!-- 11 -->
+<section id="regras" class="escuro"><div class="wrap">
+  <div class="eyebrow"><span class="num">11</span>Pode / Não pode</div>
+  <h2>Resumo de bolso</h2>
+  <div class="grid g2">
+    <div class="tile amor"><h4>Pode</h4><ul class="check" style="--x:0"><li>Usar sempre os arquivos oficiais desta pasta</li><li>Muito Creme e respiro; Vermelho Amor só no que é emoção</li><li>Um coração por peça (além do logo)</li><li>Toldo nas bordas, padrão no fundo</li><li>Fotos reais com luz natural</li></ul></div>
+    <div class="tile choc" style="border-color:#5a3426"><h4>Não pode</h4><ul class="check x"><li>Redesenhar, esticar, girar ou recolorir o logo</li><li>Misturar com outras fontes “parecidas”</li><li>Texto longo em Dancing Script</li><li>Logo sobre foto movimentada sem fundo creme</li><li>Caramelo em textos pequenos</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 12 -->
+<section id="arquivos" class="branco"><div class="wrap">
+  <div class="eyebrow"><span class="num">12</span>Arquivos e produção</div>
+  <h2>O que tem na pasta</h2>
+  <div class="tbl"><table>
+    <tr><th>Pasta</th><th>Conteúdo</th><th>Formatos</th></tr>
+    <tr><td><code>01-logo</code></td><td>Principal, horizontal, selo, símbolo e assinatura em 5 versões de cor; favicon; construção; tamanhos mínimos; usos incorretos</td><td>SVG (vetor) + PNG transparente</td></tr>
+    <tr><td><code>02-cores</code></td><td>Paleta, proporção, variáveis CSS, JSON, paleta .gpl</td><td>SVG, PNG, CSS, JSON, GPL</td></tr>
+    <tr><td><code>03-tipografia</code></td><td>Espécime e as 4 fontes com licença OFL</td><td>TTF, SVG, PNG</td></tr>
+    <tr><td><code>04-grafismos</code></td><td>Padrões (tile e aplicados), toldo, ilustrações de produto, 14 ícones</td><td>SVG, PNG</td></tr>
+    <tr><td><code>05-embalagens</code></td><td>Faca da caixa, mockups, lacre, selo, tag, etiqueta, papel de seda</td><td>SVG em mm, PNG 300 dpi</td></tr>
+    <tr><td><code>06-papelaria</code></td><td>Cartão de visita, agradecimento, cardápio A5</td><td>SVG em mm, PNG</td></tr>
+    <tr><td><code>07-redes-sociais</code></td><td>Avatares, posts, story, capas de destaque</td><td>SVG, PNG</td></tr>
+    <tr><td><code>_fonte</code></td><td>Código que gera todo o kit (muda uma cor em um lugar e regenera tudo)</td><td>Python, JS</td></tr>
+  </table></div>
+  <h3>Checklist para a gráfica</h3>
+  <ul class="check">
+    <li>Envie o <strong>SVG</strong> (ou PDF exportado dele): é vetor, imprime nítido em qualquer tamanho.</li>
+    <li>Peças em mm já estão no tamanho final. Peça para a gráfica adicionar <strong>3 mm de sangria</strong> e converter para CMYK.</li>
+    <li>Peça <strong>prova de cor</strong> do Vermelho Amor e do Chocolate antes da tiragem.</li>
+    <li>Papéis sugeridos: caixa em cartão 300 g, tags em couché 300 g fosco ou kraft 240 g, adesivos em vinil fosco ou couché.</li>
+    <li>Na sacola kraft, use só a versão 1 cor (chocolate). Ela foi feita para isso.</li>
+  </ul>
+  <h3>Controle de versão</h3>
+  <p>Versão 1.0 · novembro de 2026. Sempre que algo mudar, atualize a data aqui e regenere os arquivos.</p>
+</div></section>
+
+<footer>
+  <img src="../01-logo/svg/principal/fda-principal-negativo.svg" alt="Fornada de Amor">
+  <p class="script" style="font-size:28px;margin:0 auto;color:#F0646E">feito em casa, com muito carinho</p>
+</footer>
+</body>
+</html>

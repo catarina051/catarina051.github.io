@@ -1,0 +1,16 @@
+:root {
+  --fda-chocolate: #3B1F14; /* Chocolate Forno — Primária · logo, títulos e textos */
+  --fda-amor: #C42D3A; /* Vermelho Amor — Primária · coração, destaques e chamadas */
+  --fda-creme: #FBF1E3; /* Creme Massa — Fundo principal · respiro */
+  --fda-caramelo: #B8682E; /* Caramelo Casquinha — Secundária · subtítulos e detalhes */
+  --fda-queijo: #EDB247; /* Dourado Queijo — Secundária · linha de salgados */
+  --fda-glace: #F5CFC8; /* Rosa Glacê — Apoio · linha de doces e fundos suaves */
+  --fda-cacau: #7A5240; /* Cacau — Neutra · texto secundário */
+  --fda-farinha: #EADBC8; /* Farinha — Neutra · linhas e divisores */
+  --fda-kraft: #C9A27A; /* Kraft — suporte de embalagem */
+
+  --fda-fonte-titulo: 'Fraunces', Georgia, serif;
+  --fda-fonte-script: 'Dancing Script', cursive;
+  --fda-fonte-texto: 'Nunito', 'Helvetica Neue', Arial, sans-serif;
+  --fda-fonte-mao: 'Caveat', cursive;
+}
